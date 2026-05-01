@@ -1,0 +1,40 @@
+# Maven
+/target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs & Reports
+/logs/
+/test-output/
+/extent-reports/
+/allure-results/
+/allure-report/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+*.bak
+
+# Environment files
+.env
+config.properties
+
+# Drivers
+/drivers/
+*.exe
+
+# Node
+node_modules/
